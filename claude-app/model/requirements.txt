@@ -1,0 +1,5 @@
+openpyxl>=3.1.0
+mlx>=0.22.0
+mlx-lm>=0.22.0
+numpy>=1.26.0
+huggingface-hub>=0.25.0

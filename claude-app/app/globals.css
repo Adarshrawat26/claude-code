@@ -1,0 +1,88 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+@import "highlight.js/styles/github-dark.css";
+
+:root {
+  --background: #0a0a0a;
+  --foreground: #e5e5e5;
+  --accent: #8b5cf6;
+  --accent-hover: #7c3aed;
+  --surface: #141414;
+  --surface-2: #1c1c1c;
+  --border: rgba(255, 255, 255, 0.06);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.streaming-cursor::after {
+  content: "▊";
+  animation: blink 1s infinite;
+  color: var(--accent);
+  font-size: 0.8em;
+  margin-left: 1px;
+}
+
+.prose {
+  color: #a3a3a3;
+}
+
+.prose h1, .prose h2, .prose h3, .prose h4 {
+  color: #e5e5e5;
+  font-weight: 500;
+}
+
+.prose strong {
+  color: #e5e5e5;
+}
+
+.prose ul, .prose ol {
+  color: #a3a3a3;
+}
+
+.prose li::marker {
+  color: var(--accent);
+}
+
+.prose hr {
+  border-color: var(--border);
+}
+
+.hljs {
+  background: transparent !important;
+  padding: 0 !important;
+}
+
+textarea, input, button, a {
+  transition: all 150ms ease;
+}

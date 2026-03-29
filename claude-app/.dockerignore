@@ -1,0 +1,10 @@
+node_modules
+.next
+.env
+.env.local
+*.db
+model/.venv
+model/adapters
+model/data/live_train.jsonl
+model/data/feedback.jsonl
+.git
